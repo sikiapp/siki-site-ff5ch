@@ -1,0 +1,47 @@
+{
+ "query": "ブラウザ",
+ "start": 0,
+ "page": 200,
+ "total": 3,
+ "items": [
+  {
+   "title": "【専ブラ】5ちゃんねるブラウザ「ChMate」part283 ",
+   "count": 6,
+   "created": 1797041721,
+   "board_id": "applism",
+   "url": "http://egg.5ch.io/test/read.cgi/applism/1797041721/",
+   "board": {
+    "title": "スマホアプリ",
+    "url": "http://egg.5ch.io/applism/"
+   },
+   "point": 0
+  },
+  {
+   "title": "久々の新エンジン。ゼロから開発したブラウザ「Ladybird」が誕生  [朝一から閉店までφ★]",
+   "count": 55,
+   "created": 1796630268,
+   "board_id": "bizplus",
+   "url": "http://egg.5ch.io/test/read.cgi/bizplus/1796630268/",
+   "board": {
+    "title": "ビジネスnews+",
+    "url": "http://egg.5ch.io/bizplus/"
+   },
+   "point": 0
+  },
+  {
+   "title": "Firefox &amp; Chrome &lt;比較&gt; [記者★]",
+   "count": 12,
+   "created": 1792579313,
+   "board_id": "software",
+   "url": "http://egg.5ch.io/test/read.cgi/software/1792579313/",
+   "board": null,
+   "point": 0
+  },
+  {
+   "title": "壊れた行",
+   "count": 1,
+   "url": "https://example.com/",
+   "point": 0
+  }
+ ]
+}
