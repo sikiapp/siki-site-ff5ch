@@ -9,7 +9,7 @@
 // Board keys become folder names, so the query is kept as base64url of its UTF-8 bytes.
 
 // Only types come from the SDK, so the bundle holds this file's code alone.
-import type { BoardInfo, BoardRef, SiteContext, SitePlugin, SiteRef, ThreadPage, ThreadRow } from 'siki-site-plugin-sdk'
+import type { BoardInfo, BoardRef, SiteContext, SitePlugin, SiteRef, ThreadPage, ThreadRow } from '@romtenma/siki-site-plugin-sdk'
 
 const HOST = 'ff5ch.syoboi.jp'
 const ORIGIN = `https://${HOST}`

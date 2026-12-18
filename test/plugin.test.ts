@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import test from 'node:test'
 
-import { createTestContext, readManifest, runResolveUrl, runThreadList } from 'siki-site-plugin-sdk/testing'
+import { createTestContext, readManifest, runResolveUrl, runThreadList } from '@romtenma/siki-site-plugin-sdk/testing'
 import plugin, { boardToQuery, queryToBoard } from '../src/index'
 
 // The fixture is a small hand-written search result in the shape of ff5ch's alt=json.
